@@ -1,46 +1,101 @@
 # Hi, I'm Pavan Kumar Bathula 👋
 
 ## About Me
-- Master's Student in Computer Science at University of Central Florida
-- Teaching Assistant for Machine Learning and Discrete Structures II
-- Interested in Data Analytics, Machine Learning, and Software Development
-- Passionate about building data-driven applications and AI solutions
+
+* Master's Student in Computer Science at the University of Central Florida
+* Teaching Assistant for Machine Learning and Discrete Structures II
+* Passionate about Data Analytics, Machine Learning, Artificial Intelligence, and Software Development
+* Experienced in building data-driven dashboards, machine learning models, and full-stack applications
 
 ## Technical Skills
-- Python
-- Java
-- SQL
-- IBM Cognos Analytics
-- Machine Learning
-- React.js
-- Node.js
-- OpenCV
-- Pandas
-- Git & GitHub
+
+### Programming Languages
+
+* Python
+* Java
+* SQL
+* JavaScript (ES6+)
+* HTML
+
+### Data Analytics & Visualization
+
+* IBM Cognos Analytics
+* Pandas
+* NumPy
+* Data Cleaning & Transformation
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Dashboard Development
+
+### Databases
+
+* SQL
+* Firebase Firestore
+
+### Web Scraping & Data Collection
+
+* BeautifulSoup
+* Web Scraping
+* Data Extraction
+
+### Machine Learning & AI
+
+* Machine Learning
+* Deep Learning
+* Computer Vision
+* Prompt Engineering
+* OpenCV
+* MediaPipe
+* Scikit-learn
+
+### Web Development
+
+* React.js
+* React Router DOM
+* Node.js
+* Express.js
+* Flask
+* Tailwind CSS
+
+### Tools & Technologies
+
+* Git
+* GitHub
+* Firebase Authentication
+* VS Code
+* Agile Methodologies
 
 ## Featured Projects
-### Technology Trends Dashboard (IBM Cognos)
-- Interactive dashboards analyzing developer survey data
-- Demographics Dashboard
-- Current Technology Usage Dashboard
-- Future Technology Trends Dashboard
+
+### Technology Trends Dashboard (IBM Cognos Analytics)
+
+* Built interactive dashboards analyzing developer demographics, technology usage, and future technology trends.
+* Performed data cleaning and transformation using Python and Pandas.
 
 ### Evaluating Prompt Chaining in Large Language Models
-- Comparative analysis using Claude AI and Gemini
-- Evaluated prompt effectiveness using BLEU and ROUGE metrics
+
+* Conducted comparative analysis using Claude AI and Gemini.
+* Evaluated prompt effectiveness using BLEU and ROUGE metrics.
 
 ### Yoga Pose Classification
-- Machine learning-based yoga pose recognition using MediaPipe
-- Compared Random Forest, SVM, and Neural Network models
+
+* Developed a pose classification system using MediaPipe and machine learning algorithms.
+* Compared Random Forest, SVM, and Neural Network models.
 
 ### Human Action Recognition
-- Activity recognition using OpenCV and deep learning models
-- Temporal sequence modeling for video classification
+
+* Built activity recognition models using OpenCV and deep learning techniques.
+
+### Image-Based Phishing Detection
+
+* Developed a secure authentication system using image verification, OTP authentication, and steganography.
 
 ## Education
-- MS Computer Science, University of Central Florida
-- B.Tech Computer Science and Engineering, VIT Amaravati
+
+* Master of Science in Computer Science — University of Central Florida
+* Bachelor of Technology in Computer Science and Engineering — VIT Amaravati
 
 ## Connect With Me
-- LinkedIn: www.linkedin.com/in/bathula-pavan
-- Email: pavankumar01112002@gmail.com
+
+* LinkedIn: [www.linkedin.com/in/bathula-pavan](http://www.linkedin.com/in/bathula-pavan)
+* Email: [pavankumar01112002@gmail.com](mailto:pavankumar01112002@gmail.com)
